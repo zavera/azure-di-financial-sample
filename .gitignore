@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.log
+.venv/
+.mypy_cache/
+
+# Never commit real tax documents — sample Data/ folder contains synthetic data only
+real-data/
+local-docs/
